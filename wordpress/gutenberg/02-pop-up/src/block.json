@@ -1,0 +1,23 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "yojandev/pop-up",
+	"title": "Pop-up",
+	"description": "Un botón que abre una ventana con el contenido que quieras.",
+	"category": "widgets",
+	"icon": "external",
+	"attributes": {
+		"buttonText": {
+			"type": "string",
+			"default": "Abrir pop-up"
+		},
+		"delay": {
+			"type": "number",
+			"default": 0
+		}
+	},
+	"editorScript": "file:./index.js",
+	"viewScript": "file:./view.js",
+	"style": "file:./style-index.css",
+	"render": "file:./render.php"
+}
