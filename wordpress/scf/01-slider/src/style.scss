@@ -1,0 +1,46 @@
+.slider swiper-container {
+	--swiper-theme-color: #fff;
+	--swiper-pagination-bullet-inactive-color: #fff;
+}
+
+.slide {
+	position: relative;
+	display: flex;
+	align-items: center;
+	min-height: 500px;
+	background: #111;
+	color: #fff;
+
+	img {
+		position: absolute;
+		inset: 0;
+		width: 100%;
+		height: 100%;
+		object-fit: cover;
+		opacity: 0.5;
+	}
+
+	&__content {
+		position: relative;
+		max-width: 600px;
+		padding: 40px 80px;
+	}
+
+	&__title {
+		margin: 0;
+		font-size: 40px;
+	}
+
+	&__text {
+		margin: 16px 0 24px;
+	}
+
+	&__button {
+		display: inline-block;
+		padding: 12px 24px;
+		border-radius: 6px;
+		background: #fff;
+		color: #111;
+		text-decoration: none;
+	}
+}

@@ -1,0 +1,18 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "yojandev/slider",
+	"title": "Slider",
+	"description": "Un slider con imagen, título, texto y botón.",
+	"category": "media",
+	"icon": "images-alt2",
+	"supports": {
+		"align": [ "wide", "full" ]
+	},
+	"acf": {
+		"blockVersion": 3,
+		"renderTemplate": "render.php"
+	},
+	"script": "file:./index.js",
+	"style": "file:./style-index.css"
+}

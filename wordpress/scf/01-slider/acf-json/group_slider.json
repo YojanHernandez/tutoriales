@@ -1,0 +1,55 @@
+{
+    "key": "group_slider",
+    "title": "Slider",
+    "fields": [
+        {
+            "key": "field_slider_slides",
+            "label": "Diapositivas",
+            "name": "slides",
+            "type": "repeater",
+            "layout": "block",
+            "button_label": "Agregar diapositiva",
+            "sub_fields": [
+                {
+                    "key": "field_slider_image",
+                    "label": "Imagen",
+                    "name": "image",
+                    "type": "image",
+                    "return_format": "id",
+                    "preview_size": "medium"
+                },
+                {
+                    "key": "field_slider_title",
+                    "label": "Título",
+                    "name": "title",
+                    "type": "text"
+                },
+                {
+                    "key": "field_slider_text",
+                    "label": "Texto",
+                    "name": "text",
+                    "type": "textarea",
+                    "rows": 3
+                },
+                {
+                    "key": "field_slider_button",
+                    "label": "Botón",
+                    "name": "button",
+                    "type": "link",
+                    "return_format": "array"
+                }
+            ]
+        }
+    ],
+    "location": [
+        [
+            {
+                "param": "block",
+                "operator": "==",
+                "value": "yojandev/slider"
+            }
+        ]
+    ],
+    "active": true,
+    "modified": 1798300000
+}
