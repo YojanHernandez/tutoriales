@@ -1,0 +1,10 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "yojandev/hello-world",
+	"title": "Hello World",
+	"description": "Un bloque de ejemplo que muestra un saludo.",
+	"category": "text",
+	"icon": "smiley",
+	"editorScript": "file:./index.js"
+}
